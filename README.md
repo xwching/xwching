@@ -1,5 +1,7 @@
 ## Hi there 👋
-
+- 🔭 I’m currently working on getting more knowledge
+- 🌱 I’m currently learning Github, the Cloud, etc
+  
 <!--
 **xwching/xwching** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
